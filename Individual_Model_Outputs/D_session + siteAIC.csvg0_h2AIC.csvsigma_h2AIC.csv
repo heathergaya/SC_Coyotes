@@ -1,0 +1,2 @@
+"","model","detectfn","npar","logLik","AIC","AICc"
+"candidate.hcov","D~session + site g0~h2 sigma~h2 pmix~h2","halfnormal",16,-1153.34421700668,2338.688,2341.694

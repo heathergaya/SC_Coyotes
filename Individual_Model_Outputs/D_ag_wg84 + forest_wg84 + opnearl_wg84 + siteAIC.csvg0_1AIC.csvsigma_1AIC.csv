@@ -1,0 +1,2 @@
+"","model","detectfn","npar","logLik","AIC","AICc"
+"candidate.hcov","D~ag_wg84 + forest_wg84 + opnearl_wg84 + site g0~1 sigma~1 pmix~h2","halfnormal",16,-1144.6123176206,2321.225,2324.23
