@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1475097389.svg)](https://doi.org/10.5281/zenodo.24615884)
 # Repository metadata: Coyote density in South Carolina, 2019–2020
 
 This repository contains formatted capture–recapture data, spatial covariates, R scripts, fitted spatially explicit capture–recapture (SECR) models, and model selection results associated with the accompanying manuscript. Refer to the manuscript for details of field sampling, covariate preparation, and statistical methodology.
